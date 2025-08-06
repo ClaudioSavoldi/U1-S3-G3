@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>U1-S3-G3 Dom events</title>
+  </head>
+  <body>
+    <h1>DOm Events</h1>
+    <h2>Gli eventi possono essere indicati ai nostri nodi in modi diversi</h2>
+    <ol>
+      <li>In Linea- sul tag HTML come attributo evento</li>
+      <li>Tramite Proprietà del nodo</li>
+      <li>Tramite metodo sul nodo</li>
+    </ol>
+    <section>
+      <h3>In Linea</h3>
+      <p>Questo metodo lo useremo se la struttura html esiste già e vogliamo applicarci un evento</p>
+      <button onclick="handleInlineEvent()">Evento In-Line</button>
+      <!--   <button onclick=" console.log(logtrigger)">console log trigger</button> non fare -->
+    </section>
+
+    <section>
+      <h3>proprieta del nodo</h3>
+      <p>Per applicare un metodo occorrera prima selezionare un nodo</p>
+      <button id="button2">Eventosu proprieta</button>
+      <button id="button22">Eventosu proprieta numero 2</button>
+    </section>
+    <section>
+      <h3>metodo sul nodo</h3>
+      <p>Per applicare un metodo uso add event listener</p>
+      <button id="button3">add event lsit event</button>
+    </section>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
